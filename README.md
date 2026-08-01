@@ -1,4 +1,4 @@
-# AI Engineering Intern Portfolio
+# AI Engineering Portfolio
 
 Five small projects built to demonstrate the core areas of an AI Engineering
 Intern role: building/testing AI agents, prompt engineering, Python

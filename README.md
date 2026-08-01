@@ -10,11 +10,11 @@ anyone reviewing this can run them without cost.
 
 | # | Project | Covers |
 |---|---------|--------|
-| 1 | [`01-agent-with-tools`](01-agent-with-tools) | AI agents, agent frameworks, Python |
-| 2 | [`02-prompt-engineering-femtech-faq`](02-prompt-engineering-femtech-faq) | Prompt engineering, conversation flows, testing/documentation |
-| 3 | [`03-fastapi-llm-service`](03-fastapi-llm-service) | APIs, FastAPI, databases, AWS/Vercel deployment notes |
-| 4 | [`04-prompt-test-harness`](04-prompt-test-harness) | Testing, identifying issues, documenting findings |
-| 5 | [`05-voice-ai-pipeline`](05-voice-ai-pipeline) | Voice AI platforms/integrations, automation |
+| 1 | [`agent-with-tools`](agent-with-tools) | AI agents, agent frameworks, Python |
+| 2 | [`prompt-engineering-femtech-faq`](prompt-engineering-femtech-faq) | Prompt engineering, conversation flows, testing/documentation |
+| 3 | [`fastapi-llm-service`](fastapi-llm-service) | APIs, FastAPI, databases, AWS/Vercel deployment notes |
+| 4 | [`prompt-test-harness`](prompt-test-harness) | Testing, identifying issues, documenting findings |
+| 5 | [`voice-ai-pipeline`](voice-ai-pipeline) | Voice AI platforms/integrations, automation |
 
 Each project has its own README with setup steps, an explanation of design
 choices, and a "what I'd improve with more time" section — being upfront
